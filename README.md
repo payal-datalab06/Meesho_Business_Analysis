@@ -128,7 +128,7 @@ Interested in transforming data into meaningful business insights using data ana
 
 🔗 **LinkedIn:** [Payal Patil](https://www.linkedin.com/in/payalpatildataanalytics)
 
-🔗 Email: payal.patil.work.@gmail.com
+🔗 **Email:** payal.patil.work.@gmail.com
 ---
 
 ⭐ If you find this project interesting, feel free to explore the repository!
