@@ -124,11 +124,11 @@ Aspiring Data Analyst | B.Com Graduate
 
 Interested in transforming data into meaningful business insights using data analytics and visualisation tools.
 
-🔗 **GitHub:** [payal-datalab06](https://github.com/payal-datalab06)
+🔗 **Connect with me**
 
-🔗 **LinkedIn:** [Payal Patil](https://www.linkedin.com/in/payalpatildataanalytics)
-
-🔗 **Email:** [Payal Patil](payal.patil.work.@gmail.com)
+- 💼 [LinkedIn](https://www.linkedin.com/in/payalpatildataanalytics)
+- 🐙 [GitHub](https://github.com/payal-datalab06)
+- 📧 [Email](mailto:payal.patil.work@gmail.com)
 ---
 
 ⭐ If you find this project interesting, feel free to explore the repository!
