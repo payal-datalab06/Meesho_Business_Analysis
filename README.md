@@ -108,19 +108,6 @@ Based on the analysis, businesses can investigate opportunities to:
 - Evaluate COD-related order performance.
 - Track key business KPIs regularly to support operational decisions.
 
-## 📂 Project Structure
-
-```text
-Meesho-Business-Analysis/
-│
-├── README.md
-├── Meesho_Business_Analysis.pbix
-│
-└── screenshots/
-    ├── dashboard-overview.png
-    └── dashboard-details.png
-```
-
 ## ▶️ How to Access the Project
 
 1. Clone or download this repository.
@@ -141,7 +128,7 @@ Interested in transforming data into meaningful business insights using data ana
 
 🔗 **LinkedIn:** [Payal Patil](https://www.linkedin.com/in/payalpatildataanalytics)
 
-🔗 **
+🔗 Email: payal.patil.work.@gmail.com
 ---
 
 ⭐ If you find this project interesting, feel free to explore the repository!
