@@ -127,7 +127,8 @@ Interested in transforming data into meaningful business insights using data ana
 🔗 **GitHub:** [payal-datalab06](https://github.com/payal-datalab06)
 
 🔗 **LinkedIn:** [Payal Patil](https://www.linkedin.com/in/payalpatildataanalytics)
-🔗 **Email:** payal.patil.work.@gmail.com
+
+🔗 **Email:** [Payal Patil](payal.patil.work.@gmail.com)
 ---
 
 ⭐ If you find this project interesting, feel free to explore the repository!
